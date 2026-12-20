@@ -1,0 +1,13 @@
+.env
+.idea/
+.DS_Store
+reports/pilot/
+*.bundle
+*.pem
+raw/
+archive (2)/
+data/
+__pycache__/
+.venv/
+reports/nfl/
+reports/synthetic/
