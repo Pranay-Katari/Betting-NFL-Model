@@ -2,6 +2,7 @@
 .idea/
 .DS_Store
 reports/pilot/
+reports/experiments/
 *.bundle
 *.pem
 raw/
